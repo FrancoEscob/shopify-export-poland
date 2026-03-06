@@ -1,0 +1,13 @@
+{
+  "name": "shopify-export-poland",
+  "version": "1.0.0",
+  "description": "Export Shopify products by tag with Poland market pricing (PLN) to CSV",
+  "main": "export.js",
+  "scripts": {
+    "start": "node export.js"
+  },
+  "dependencies": {
+    "csv-writer": "^1.6.0",
+    "dotenv": "^16.4.5"
+  }
+}
